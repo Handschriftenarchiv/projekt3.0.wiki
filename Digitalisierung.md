@@ -1,0 +1,1 @@
+In dieses Feld muss der Link zur Issuu-Seite für die jeweilige Handschrift eingefügt werden. Diese wird dann einfach als Link auf der Details-Seite (`suche/details.php`) eingefügt.
