@@ -9,7 +9,7 @@ Für den Fall, das der Feldwert `Setzter` `Kruzianer (mehrere)` ist muss dieses 
 `Setzer: Kruzianer (mehrere)`
 `Bemerkungen:`
 ```
-- Namen und Kürzel:"Huhle"[Gottfried],"S.Anger"[Siegfried],"Rothe"[Ulrich],"JW"[vermutl. Hans-Jürgen Wächtler],"E.S.",Monogramm M und T,"CP"[Christian Pfretzschner]
+Namen und Kürzel:"Huhle"[Gottfried],"S.Anger"[Siegfried],"Rothe"[Ulrich],"JW"[vermutl. Hans-Jürgen Wächtler],"E.S.",Monogramm M und T,"CP"[Christian Pfretzschner]
 ```
 
 Legende:
