@@ -15,7 +15,7 @@ Namen und Kürzel:"Huhle"[Gottfried],"S.Anger"[Siegfried],"Rothe"[Ulrich],"JW"[v
 Legende:
 `[Name]` ist eine Ergänzung zu dem gefunden Kürzel oder Namen. Wurde also beispielsweise `Gunter` auf einer Handschrift gefunden kann entweder mit `Gross` vervollständigt werden, wenn dieser Name mit einer Namensliste des Kreuzschularchives abgeglichen werden konnte oder mit `vermutl. Gunter Herzog` angegeben werden, wenn der Name oder das Kürzel nicht **eindeutig** aufgeschlüsselt werden konnte. 
 
-**Achtung: es muss auch mit angegeben werden, wie oft ein Schreiber ein Werk verfasst hat. Also beispielsweise `Namen und Kürzel: 3x "Hünel" [Friedemann]`
+**Achtung: es muss auch mit angegeben werden, wie oft ein Schreiber ein Werk verfasst hat. Also beispielsweise `Namen und Kürzel: 3x "Hünel" [Friedemann]`**
 
 ## Kopien von Handschriften
 Hier gelten grundsätzlich die selben Verfahren, wie bei den handschriftlichen Archivalien
