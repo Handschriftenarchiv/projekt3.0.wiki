@@ -18,7 +18,8 @@ Legende:
 **Achtung: es muss auch mit angegeben werden, wie oft ein Schreiber ein Werk verfasst hat. Also beispielsweise `Namen und Kürzel: 3x "Hünel" [Friedemann]`**
 
 ## Kopien von Handschriften
-Hier gelten grundsätzlich die selben Verfahren, wie bei den handschriftlichen Archivalien
+Hier gelten grundsätzlich die selben Verfahren, wie bei den handschriftlichen Archivalien.
+Hier besteht die Besonderheit, dass wenn für einen Chorsatz nur _ein_ Schreiber genannt ist (da das Werk photokopiert wurde) so ist der Wert des Feldes `Setzer:` gleich `Name des Scheibers` bzw. `Kruzianer _Name des Schreibers_`
 
 ## Drucke
 Da Drucke meist von einem Verlag oder einer anderweitigen Institution verlegt werden, spielt dieses Feld in dem Falle keine Rolle und bekommt den Wert `Null`. Nur das Feld Verlag ist für gedruckte Archivalien relevant.
