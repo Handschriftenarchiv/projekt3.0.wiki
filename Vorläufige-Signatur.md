@@ -1,3 +1,5 @@
+**Achtung: Das folgende gilt erst, wenn #58 komplett abgeschlossen ist und alle Datenbank-Einträge nach einem Kriterium geordnet sind! Bei der Momentanen Erfassung bekommt das Felt `Signatur` KEINEN Wert!**
+
 Die vorläufige Signatur soll momentan das Wiederfinden von Archivalien und deren Wiedererkennungswert steigern. Sie besteht genrell aus 6 Ziffern, die in der Datenbank als Ziffernfolge eingegeben wird.
 In der Datenbank: `ZZZZZZ`
 In der visullen Ausgabe und bei der allgemeinen Signatur-Angabe: `ZZ-ZZ-ZZ`
@@ -20,5 +22,4 @@ Druck im Kasten 8: 2208 [visuell: 22-08-]
 ```
 3.Erfasste Kopie von Handschrift in Kasten 7: 210703 [visuell: 21-07-03]
 20.erfasstes handschriftliches Werk in Kasten 2: 200220 [visuell: 20-02-20]
-
 
