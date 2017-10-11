@@ -1,5 +1,5 @@
-**Achtung: Das folgende gilt erst, wenn #58 komplett abgeschlossen ist und alle Datenbank-Einträge nach einem Kriterium geordnet sind! Bei der Momentanen Erfassung bekommt das Felt `Signatur` KEINEN Wert!**
-
+**Achtung: Das folgende gilt erst, wenn #58 komplett abgeschlossen ist und alle Datenbank-Einträge nach einem Kriterium geordnet sind! Bei der Momentanen Erfassung bekommt das Feld `Signatur` KEINEN Wert!**
+***
 Die vorläufige Signatur soll momentan das Wiederfinden von Archivalien und deren Wiedererkennungswert steigern. Sie besteht genrell aus 6 Ziffern, die in der Datenbank als Ziffernfolge eingegeben wird.
 In der Datenbank: `ZZZZZZ`
 In der visullen Ausgabe und bei der allgemeinen Signatur-Angabe: `ZZ-ZZ-ZZ`
