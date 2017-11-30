@@ -14,6 +14,7 @@ Da der Setzer nicht in allen Archivalien genannt wird, gelten folgende Regeln f�
     6. **[Dieser Absatz wird z.Zt. überprüft.]**  
 Falls ein Kürzel mehrmals vorhanden ist, ist auch dies anzugeben, indem hinter dem Kürzel oder, falls vorhanden, hinter der Auflösung des Kürzels zuerst `(x`, dann die Anzahl der Archivalien des Werkes mit dem genannten Kürzel und abschließend `)` gesetzt wird.
     7. Falls mehrere Setzer angegeben werden, so sind diese durch `<br>` zu trennen.
+    8. Falls statt eines Kürzels der ganze Name ausgeschrieben wurde und dieser in den Kruzianerlisten gefunden werden kann, so ist der Name ohne Anführungszeichen anzugeben.
 3. Sind zwischen verschiedenen Archivalien des selben Werkes eindeutige Unterschiede zu erkennen so gilt als Feldwert ebenfalls `Kruzianer (mehrere)`, auch wenn keine Kürzel darauf zu erkennen sind.
 
 _Ein Beispiel:_
