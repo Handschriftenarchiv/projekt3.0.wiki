@@ -1,4 +1,4 @@
-# Willkommen im Github-Wiki zum Projekt 3.0.
+## Willkommen im Github-Wiki zum Projekt 3.0.
 
 Dieses Wiki enthält Hinweise zur Benutzung der MySQL-Datenbank, Hinweise zur Datenerfassung und zur Signaturvergabe/-aufschlüsselung.
 
