@@ -2,7 +2,7 @@ Diese Übersicht dient lediglich der Übersicht über die Komponistenkürzel und
 
 ### Komponistenkürzel
 
-* UNB - NULL
+* UNB - Unbekannt/Anonymus
 * ALB - Albert Becker
 * AKR - Albert Kranz
 * ATG - Alexander Tichonowitsch Gretschaninow
