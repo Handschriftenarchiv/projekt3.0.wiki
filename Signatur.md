@@ -8,6 +8,6 @@ Die zweite Identifizierungsmöglichkeit nach der Signatur ist der Typus der Arch
 3. **lfd. Nummer, im Bezug zum Komponisten:**
 Werke die einem Komponisten und einem Typus zugeordnet wurden, werden alphabetisch nach Titel sortiert durchnummeriert.
 
-Die einzelnen Teilaspekte der Signatur werden durch `/` abgetrennt, um die Übersicht zu behalten. Der Bestand wird nach der Signatur systematisiert bzw. sortiert und die Aufbewahrungskästen dem entsprechend beschriftet.
+Die einzelnen Teilaspekte der Signatur werden durch `-` abgetrennt, um die Übersicht zu behalten. Der Bestand wird nach der Signatur systematisiert bzw. sortiert und die Aufbewahrungskästen dem entsprechend beschriftet.
 
-Die fiktive Handschrift **A**_benddämmerung_ von *J. S. Bach* bekäme beispielsweise die Signatur `JSB/H/001`. Diese laufende Nummer besteht aus drei Ziffern.
+Die fiktive Handschrift **A**_benddämmerung_ von *J. S. Bach* bekäme beispielsweise die Signatur `JSB-H-001`. Diese laufende Nummer besteht aus drei Ziffern.
