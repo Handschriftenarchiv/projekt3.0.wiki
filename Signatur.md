@@ -6,7 +6,7 @@ Im Handschriftenarchiv sind alle Komponisten durch eineindeutige Kürzel abgekü
 2. **Typus/Art der Archivalie:**
 Die zweite Identifizierungsmöglichkeit nach der Signatur ist der Typus der Archivalie. Es gibt *Handschriften* (`H`), *Kopien von Handschriften* (`K`) und *Drucke* (`D`). Diese werden hinter das Komponistenkürzel geschrieben.
 3. **lfd. Nummer, im Bezug zum Komponisten:**
-Werke die einem Komponisten und einem Typus zugeordnet wurden, werden alphabetisch nach Titel sortiert durchnummeriert.
+Werke die einem Komponisten und einem Typus zugeordnet wurden, werden nach Einfüge-Reihenfolge in die Datenbank durchnummeriert.
 
 Die einzelnen Teilaspekte der Signatur werden durch `-` abgetrennt, um die Übersicht zu behalten. Der Bestand wird nach der Signatur systematisiert bzw. sortiert und die Aufbewahrungskästen dem entsprechend beschriftet.
 
