@@ -4,6 +4,7 @@ Diese Übersicht dient lediglich der Übersicht über die Komponistenkürzel und
 
 * UNB - Unbekannt/Anonymus
 * ALB - Albert Becker
+* ALO - Antonio Lotti
 * AKR - Albert Kranz
 * ATG - Alexander Tichonowitsch Gretschaninow
 * AHA - Andreas Hammerschmidt
