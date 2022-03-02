@@ -1,6 +1,6 @@
 Diese Übersicht dient lediglich der Übersicht über die Komponistenkürzel und ihre Bedeutung. **Die Signaturen werden vom System automatisch vergeben sodass es nicht notwenig ist, diese händisch in der Datenbank zu ergänzen. Sie dienen der einfach Überprüfung oder Recherche**
 
-### Komponistenkürzel
+### Komponistenkürzel (Stand: 17.03.2018)
 
 * UNB - Unbekannt/Anonymus
 * ALB - Albert Becker
