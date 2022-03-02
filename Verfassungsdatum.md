@@ -1,16 +1,20 @@
 ## allgemeines Format
 
-Das Feld Verfassungsdatum kann grundsätzlich mehr als ein Datum enthalten, z.B.:
+Das Feld Verfassungsdatum kann außer einem Datum grundsätzlich auch weiteren Text enthalten, z.B.:
 
 ```
 ungefähr 1.1.1978
+```
 oder
+```
 um 01.01.1978
 ```
 Aber natürlich ist auch einfach nur ein Datum möglich:
 ```
 05.07.1807
+```
 oder
+```
 5.7.1807
 ```
 
