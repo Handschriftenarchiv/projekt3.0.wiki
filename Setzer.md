@@ -22,7 +22,7 @@ _Ein Beispiel:_
 |Spaltenname|Inhalt               |
 |-----------|---------------------|
 |Setzer     |`Kruzianer (mehrere)`|
-|Bemerkungen|`Namen und Kürzel:<br>-"Huhle"[Gottfried Huhle]<br>-"S.A."[vermutl. Siegfried Anger]`|
+|Bemerkungen|`Namen und Kürzel:<br>- "Huhle"[Gottfried Huhle]<br>- "S.A."[vermutl. Siegfried Anger]`|
 
 ## II. Kopien von Handschriften
 1. Es gelten für Kopien von Handschriften grundsätzlich die selben Verfahren und Regeln wie unter §I beschrieben.
