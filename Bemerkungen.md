@@ -5,3 +5,7 @@ Bei der Tiefenerschließung wird für jedes Werk eine kurze Recherche gemacht, u
 Werkinformationen, werde eingeleitet mit `Zum Werk:<br>` gefolgt von den Angaben, wie Opus oder Zyklus. 
 # Setzer
 Detaillierte Angaben, wie die Setzer und deren Kürzel anzugeben sind, finden sich unter [[Setzer]].
+# Beispiel
+```
+Zum Werk: <br>In der Natur / V prìrode, Op. 63, No. 3, 1882<br>Namen und Kürzel: <br>- "H. Winkler"
+```
